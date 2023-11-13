@@ -10,7 +10,7 @@
 
 [Project Schedule][2]
 
-[2]:https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/wiki
+[2]:https://github.com/users/AshwiniCUB/projects/1
 
 # Team Members
 
