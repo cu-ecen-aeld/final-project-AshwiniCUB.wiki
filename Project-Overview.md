@@ -15,11 +15,13 @@ The primary motivation is to deploy a custom embedded Linux image on the Raspber
 The project will leverage the Buildroot build system for implementation.
 
 # Hardware Platform
-i) Raspberry PI 4
+i) Raspberry PI 4 -
 I have borrowed it from E store
-ii) BME280 Sensor
+
+ii) BME280 Sensor -
 I will buy it by myself
-iii) ESP8266 Module
+
+iii) ESP8266 Module -
 I already have it.
 
 # Open Source Projects Used
