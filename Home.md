@@ -4,7 +4,7 @@
 
 [Project Overview][1]
 
-[1]:https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/wiki
+[1]:https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/wiki/Project-Overview
 
 # Project Schedule
 
