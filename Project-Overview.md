@@ -50,7 +50,7 @@ Not Applicable
 * Application code will be hosted at [Application code](https://github.com/AshwiniCUB/final-project-aesd.git)
 
 # Schedule Page
-* Schedule Page is 
+* Schedule Page is [Schedule](https://github.com/users/AshwiniCUB/projects/1)
 # Group Overview
 The implementation of the project will be completed by Ashwini Patil.
 
