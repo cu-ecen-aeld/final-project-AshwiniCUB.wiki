@@ -28,6 +28,10 @@ I already have it.
 * [i2c example](https://github.com/shenki/linux-i2c-example/tree/master)
 * [RPi and BME280](https://github.com/andreiva/raspberry-pi-bme280/tree/master)
 * [rpi-buildroot](https://github.com/BrianSidebotham/rpi-buildroot)
+* [Apache Web Server](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Adding-a-web-server-to-your-Buildroot-project)
+* [Wifi Configuration](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
+* [I2C configuration for RaspberryPi](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
+* [RPi and BME280 interfacing](https://github.com/davebm1/c-bme280-pi)
 
 I will add more references as per project progress.
 
