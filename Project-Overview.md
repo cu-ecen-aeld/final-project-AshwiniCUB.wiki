@@ -56,8 +56,9 @@ OR
 
 # Schedule Page
 * Schedule Page is [Schedule](https://github.com/users/AshwiniCUB/projects/1)
+
 # Group Overview
 The implementation of the project will be completed by Ashwini Patil.
 
 # Demo Video
-Google drive link for demo video will be added once the implementation is complete.
+demo Wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/wiki/Ashwini's-Final-Project-Video)
