@@ -5,7 +5,7 @@ This page furnishes an outline of Ashwini's involvement in the AESD Final Projec
 The video demonstrates:
 * Project overview
 * Project Block Diagram
-* Buildroot Setup for the RPi3
+* Buildroot Setup for the RPi4
 * Integration of I2C sensor and data logging
 * WiFi setup for enabling ssh and for the web server
 * Integrating Apache-based web server
