@@ -10,6 +10,9 @@ The video demonstrates:
 * WiFi setup for enabling ssh and for the web server
 * Integrating Apache-based web server
 
+# Video Link
+Demo video link : [link]()
+
 # Challenges
 My most difficult challenge when implementing this project were:
 * WiFi Configuration: Experienced issues setting up WiFi for RPi4 post running build.sh, encountering errors and observing menuconfig package selections resetting to default. Resolved by executing clean.sh, redoing the setup, and rectifying errors.
