@@ -62,4 +62,4 @@ OR
 The implementation of the project will be completed by Ashwini Patil.
 
 # Demo Video
-demo Wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/wiki/Ashwini's-Final-Project-Video)
+Demo Wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/wiki/Ashwini's-Final-Project-Video)
