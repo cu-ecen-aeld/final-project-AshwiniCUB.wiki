@@ -9,6 +9,7 @@ The video demonstrates:
 * Integration of I2C sensor and data logging
 * WiFi setup for enabling ssh and for the web server
 * Integrating Apache-based web server
+# Testing & Demonstration
 
 # Video Link
 Demo video link : [link]()
