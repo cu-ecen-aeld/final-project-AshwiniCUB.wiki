@@ -10,7 +10,8 @@ The objective of this project is to design and develop a monitoring system that 
 The primary motivation is to deploy a custom embedded Linux image on the Raspberry Pi 4 hardware using Buildroot. This endeavor serves as a valuable opportunity to delve into both I2C driver implementation and understanding WiFi protocols. The project's core concept revolves around the significance of monitoring environmental parameters - specifically, temperature, humidity, and pressure - in a bedroom. The aim is to enhance sleep quality and prevent sleep disorders, emphasizing the crucial role of a conducive sleep environment for overall mental and physical well-being.
 
 ## Block Diagram
-![alt text](https://github.com/AshwiniCUB/final-project-aesd/blob/main/Block%20Diagram.JPG)
+![image](https://github.com/cu-ecen-aeld/final-project-AshwiniCUB/assets/123501535/f1987cb9-495a-4e95-99ed-cca213a1b9cc)
+
 # Target Build System
 The project will leverage the Buildroot build system for implementation.
 
